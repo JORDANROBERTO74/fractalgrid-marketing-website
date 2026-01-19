@@ -78,7 +78,7 @@ export default function FractalGridLanding() {
                   Fully Agentic
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  FractalGrid's AI agents don't just understand intent—they
+                  FractalGrid&apos;s AI agents don&apos;t just understand intent—they
                   reason, decide, and take action using your business policies
                   to deliver end-to-end IT resolution.
                 </p>
@@ -191,7 +191,7 @@ export default function FractalGridLanding() {
               <p className="text-slate-400 text-sm leading-relaxed">
                 FractalGrid is the leading AI agent for IT support
                 platform—recognized by G2 for ROI and customer satisfaction. Our
-                AI Agents don't just automate, they deliver. Want to see for
+                AI Agents don&apos;t just automate, they deliver. Want to see for
                 yourself?
               </p>
               <Button className="bg-white text-navy-900 font-bold py-3 px-6 rounded hover:bg-sage-200 transition-colors self-start">
@@ -558,11 +558,11 @@ export default function FractalGridLanding() {
                   Upwork Reduces Time to Resolution by 50% with FractalGrid
                 </h3>
                 <p className="text-slate-400 text-sm leading-relaxed mb-8 max-w-2xl">
-                  "We were working with a different company before. They don't
+                  &quot;We were working with a different company before. They don&apos;t
                   brand themselves as an AI product because they work
                   differently—I had to train every workflow myself. We had
                   thousands of workflows built that were often duplicated. It
-                  became a big monster that was too complicated to manage."
+                  became a big monster that was too complicated to manage.&quot;
                 </p>
                 <div className="flex flex-col md:flex-row justify-between items-end gap-6 border-b border-white/10 pb-8 mb-8">
                   <div>
@@ -657,10 +657,10 @@ export default function FractalGridLanding() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8 mt-16">
           <div className="bg-[#8cae98] rounded-none p-12 relative">
             <p className="text-navy-900 text-xl md:text-2xl font-medium leading-relaxed max-w-4xl">
-              "What has made FractalGrid resonate with customers is software
-              that plugs into a company's sales and customer service software to
+              &quot;What has made FractalGrid resonate with customers is software
+              that plugs into a company&apos;s sales and customer service software to
               learn how past issues were resolved and better predict what an
-              individual ticket might be about."
+              individual ticket might be about.&quot;
             </p>
             <div className="flex justify-between items-center mt-8 border-t border-navy-900/10 pt-6">
               <span className="text-navy-900 font-bold text-sm">Forbes</span>
@@ -686,7 +686,7 @@ export default function FractalGridLanding() {
           >
             <div className="relative z-10 max-w-xl">
               <h2 className="text-3xl font-bold text-navy-900 mb-4 font-display">
-                Support that's faster, smarter, and more human
+                Support that&apos;s faster, smarter, and more human
               </h2>
               <p className="text-navy-800 mb-8">
                 Free your team to focus on high-value customer conversations
@@ -706,13 +706,13 @@ export default function FractalGridLanding() {
                   </span>
                 </li>
                 <li className="flex items-center justify-between gap-4 text-sm text-navy-800 border-b border-navy-900/10 pb-2 cursor-pointer hover:pl-2 transition-all">
-                  Learn how FractalGrid's multi-agent system works{" "}
+                  Learn how FractalGrid&apos;s multi-agent system works{" "}
                   <span className="material-symbols-outlined text-sm">
                     arrow_forward
                   </span>
                 </li>
                 <li className="flex items-center justify-between gap-4 text-sm text-navy-800 pb-2 cursor-pointer hover:pl-2 transition-all">
-                  See how FractalGrid started and where we're headed{" "}
+                  See how FractalGrid started and where we&apos;re headed{" "}
                   <span className="material-symbols-outlined text-sm">
                     arrow_forward
                   </span>
@@ -858,7 +858,7 @@ export default function FractalGridLanding() {
             <div className="bg-navy-800 p-6 rounded-xl self-start">
               <h4 className="text-lg font-bold mb-4">Join our team</h4>
               <Button className="w-full py-2 bg-white text-navy-900 font-bold rounded text-sm hover:bg-sage-200 transition">
-                We're Hiring
+                We&apos;re Hiring
               </Button>
           </div>
           </div>
